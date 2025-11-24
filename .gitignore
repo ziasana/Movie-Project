@@ -11,3 +11,4 @@
 /backend/!**/src/test/**/target/
 backend/mvnw.cmd
 backend/mvnw
+backend/.mvn
